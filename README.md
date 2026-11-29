@@ -11,8 +11,13 @@ A Board class with some helper method is provided for counting lines of coins an
 **Installation**
 
 * clone this repository or [download](https://github.com/laxertu/connect4-ai-player/archive/refs/tags/1.0.0.tar.gz) it
-* create virtual environment: source .venv/bin/activate
-* install dependencies: pip install -r requirements.txt
+* create a virtual environment, activate it and install dependencies:
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
 
 **Usage**
 
