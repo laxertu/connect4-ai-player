@@ -166,15 +166,19 @@ class EasyAIGame(TwoPlayerGame):
 
 
 
-def create_game(game_data: dict):
-    # board_data = game_data['board']
-    my_filler = game_data['game']['players'][0]['filler']
-    adv_filler = game_data['game']['players'][1]['filler']
+def create_game(session: dict, my_player_id: str):
+    # API colors are numbers (0 is empty): here fillers are their string version
+    my_filler = adv_filler = None
+    for player in session['players']:
+        if player['id'] == my_player_id:
+            my_filler = str(player['colors'][0])
+        else:
+            adv_filler = str(player['colors'][0])
 
     player1 = Player(name='player 1', filler=my_filler)
     player2 = Player(name='player 2', filler=adv_filler)
 
-    board = Board()
+    board = Board(width=session['columns'], height=session['rows'])
 
     game = EasyAIGame(board = board, players = [player1, player2])
     return game

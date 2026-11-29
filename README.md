@@ -11,7 +11,7 @@ A Board class with some helper method is provided for counting lines of coins an
 **Installation**
 
 * clone this repository or [download](https://github.com/laxertu/connect4-ai-player/archive/refs/tags/1.0.0.tar.gz) it
-
+* create virtual environment: source .venv/bin/activate
 * install dependencies: pip install -r requirements.txt
 
 **Usage**
@@ -23,7 +23,7 @@ Execute **run.sh** to test it against Resident AI. Currently it is deployed on a
 **If you want to share your creature, I'd love to receive related PR!!**  and possibly add it as an opponent choice
 
 A client is provided here             
-https://connect4-api.onrender.com/client
+https://connect4-api.onrender.com
 
 API documentation, if you want to write your own client.  
 https://connect4-api.onrender.com/docs
